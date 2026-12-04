@@ -4,13 +4,115 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+
+     <style>
+      img {
+        height: 15px;
+        width: 15px;
+      }
+    
+
+      a {
+        color: rgb(203, 19, 163);
+        font-size: 20px;
+      }
+
+      body {
+        background-color: rgba(69, 234, 57, 0.801);
+        color: rgba(35, 126, 216, 0.877);
+        font-family: "Courier New", Helvetica, sans-serif;
+        font-size: 14px;
+        margin: 0px;
+      }
+
+      header,
+      footer,
+      table,
+      section,
+      section {
+        background-color: rgb(173, 143, 113);
+        padding: 10px;
+        margin: 10px;
+        border-radius: 10px;
+        border: 3px solid rgb(39, 30, 0);
+      }
+
+      #about {
+        border: 5px solid rgb(20, 28, 145);
+        background-color: rgb(228, 86, 86);
+        color: white;
+      }
+
+      .whatsapp-link {
+        color: rgb(1, 4, 5);
+      }
+
+      #whatsapp-logo {
+        height: 20px;
+        width: 20px;
+      }
+
+      #hero-image {
+        height: 200px;
+        width: 150px;
+      }
+      .gray-link {
+        color: gray;  
+      }
+      .link-font {
+        font-family:Verdana, Geneva, Tahoma, sans-serif
+      }
+      #skills-section {
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+      }
+    #links-section a:hover {
+        color: rgb(255, 0, 0);
+      }
+      button {
+        background-color: rgba(250, 235, 215, 0.149)
+        color: rgb(0, 0, 0);
+        border none;
+        border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+        margin-left: 20px;
+        margin-right: 180px;
+        padding: 10px;
+        opacity: 0.8;
+      }
+      button:hover {
+        background-color: rgba(22, 126, 231, 0.195);
+        color: rgba(245, 42, 42, 0.204);
+        cursor: pointer;
+        opacity: 1;
+      }
+    
+      button:active {
+        background-color: rgb(11, 11, 11);
+        color: rgba(178, 39, 39, 0.307);
+      }
+    </style>
   </head>
-  <body>
+   <!-- <body bgcolor="skyblue" text="white"> -->
+  <body
+    style="
+      background-color: rgba(173, 185, 172, 0.801);
+      color: rgba(10, 11, 10, 0.877);
+      font-family: "Courier New", Helvetica, sans-serif;
+      font-size: 14px;
+      margin: 0px;
+    style="
+      background-color: rgba(69, 234, 57, 0.801);
+      color: rgba(35, 126, 216, 0.877);
+      font-family: "Courier New", Helvetica, sans-serif;
+      font-size: 14px;
+      margin: 0px;
+    "></body>
     <h1>Резюме</h1>
     <img
       src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdFbmBm_pXyiKCH-Cmjx74-U1PzmGbERAhrcZb3-j6-g&s=10"
       alt="Герой Гимель"
-      height="250"
+      id="hero-image"
     />
     <h2>Герой Гимель</h2>
     <h3>Желаемая должность: Руководитель команды приключенцев</h3>
@@ -30,7 +132,7 @@
     <p>Опыт участия в экспедициях повышенной сложности.</p>
     <hr />
 
-    <section>
+    <section id="skills-section">
       <h2>Навыки</h2>
       <p>Выполнение индивидуальных и групповых заданий.</p>
 
@@ -94,19 +196,53 @@
       </p>
     </div>
 
-    <h2>Контакты</h2>
-    <a href="mailto:example@example.com">Email</a>
-    <a href="tel:+1234567890">Телефон</a>
-    <a href="https://wa.me/87775678796"
-      >WhatsApp
-      <img
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMYSFB79QbSQ4cFwB2mqGvJ2wcs1kDeaWlp9R72kmIlA&s=10"
-        alt="WhatsApp"height="20"
-        /> 
+   
+            <section id="contacts">
+        <h2>Контакты</h2>
+        <a href="http://wa.me/77771234567" class="whatsapp-link">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/073/542/153/small/transparent-and-white-whatsapp-logo-icon-vector.jpg"
+            id="whatsapp-logo"
+          />
+          Напишите в WhatsApp
+        </a>
+        <br />
+        <a href="/CV/index.html">Резюме Фрирен </a>
+        <link rel="stylesheet" href="CV/CV.html" />
+      </section>
 
-    <a href="/CV/index.html">Main Page </a>
-
-    <section id="Навыки"></section>
-    <ol></ol>
+      <section>
+        <h2>Форма</h2>
+        <form>
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" placeholder="Ваше имя" />
+          <br />
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+          />
+          <br />
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message"></textarea>
+          <br />
+          <button type="submit">Отправить</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <section id="links-section">
+      <hr />
+      <a href="/index.html">Главная</a>
+      <br />
+      <a class="gray-link link-font"href="mailto:salkynbaevaajsa@gmail.com">Написать нам</a>
+      <br />
+      <a class="gray-link" href="tel:+77771234567">Позвоните нам</a>
+      <br />
+      <a href="/CV/index.html">Резюме Фрирен </a>
+      </section>
+    </footer>
   </body>
 </html>
