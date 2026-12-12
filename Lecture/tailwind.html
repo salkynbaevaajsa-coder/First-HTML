@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+ @theme {
+    --color-primary: #1991d8;
+    --font-courier: 'Courier New', monospace;
+ }
+ @layer components {
+    .button-custom {
+        @apply bg-red-900 hover:bg-red-600/75 active:bg-red-500 text-white hover:text-black active:text-white px-4 rounded-lg pt-1 ms-5 border-green-900 border-4 uppercase italic md:underline shadow-lg transition duration-300
+    }
+ }
+ </style>
+</head>
+  <body>
+    <header></header>
+    <h1 class="text-7xl font-bold">Tailwind</h1>
+    </header>
+    <main>
+    <section class="bg-sky-200/70">
+        <h2>text word</h2>
+    <p class="text-1xl text-red-700 text-white hover:text-black active:text-blue-700">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+    </p>
+    <a href="bootstrap.html"
+    class="button-custom">Bootstrap</a>
+ <a href="bootstrap.html"
+    class="button-custom">Bootstrap</a>     
+ <a href="bootstrap.html"
+    class="bg-red-900 hover:bg-red-600/75 active:bg-red-500 text-white hover:text-black active:text-white px-4 rounded-lg pt-1 ms-5 border-green-900 border-4 uppercase italic md:underline shadow-lg transition duration-300">Bootstrap</a>
+</section>
+
+        <section>
+            <h2>text word</h2>
+            <div class="grid grid-cols-3 gap-3">
+                <div class="bg-black text-white rounded-lg p-4">Card 1</div>
+                <div class="bg-black text-white rounded-lg p-4">Card 2</div>
+                <div class="bg-black text-white rounded-lg p-4">Card 3</div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>footer</footer>
+  </body>
+</html>
